@@ -3,10 +3,10 @@
 [Jolt](https://github.com/rafaelaugustos/jolt) motion for SwiftUI on iOS 17+ and macOS 14+, without NativeScript or JavaScript.
 
 ```swift
-.package(url: "https://github.com/rafaelaugustos/jolt-swift.git", exact: "0.1.0")
+.package(url: "https://github.com/rafaelaugustos/jolt-swift.git", exact: "0.1.1")
 .product(name: "JoltSwiftUI", package: "jolt-swift")
 ```
 
 See the [SwiftUI guide](https://jolt.rafaelaugusto.dev/guide/swiftui).
 
-This repository is generated from `packages/swiftui` in [rafaelaugustos/jolt](https://github.com/rafaelaugustos/jolt) at each release tag. Open issues and pull requests there. 0.1.0 was generated from rafaelaugustos/jolt@d3e5ae6c9d74ba9f9a052ffa0e85d345984ff43d.
+This repository is generated from `packages/swiftui` in [rafaelaugustos/jolt](https://github.com/rafaelaugustos/jolt) at each release tag. Open issues and pull requests there. 0.1.1 was generated from rafaelaugustos/jolt@dd760b54a34e845d119f3d8c190a56fbf0f78bec.
